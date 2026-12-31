@@ -834,23 +834,24 @@ body:has(#input_checked:checked) {
 
 .appmobile {
     width: 100%;
-    max-width: 1440px;
+    max-width: 1441px;
     padding: 50px 0;
 }
 
 .appmobile_wrraper {
     width: 100%;
-    max-width: 97%;
+    max-width: 95%;
 }
 
 .appmobile_background {
     width: 100%;
-    max-width: 97%;
+    max-width: 95%;
     background-color: var(--color_E3E3E3);
     display: grid;
     grid-template-columns: 35% 60%;
     border-radius: 0 500px 500px 0;
-    gap: 32px;
+    gap: 35px;
+    height: 100%;
     justify-content: flex-end;
     align-items: center;
 }
@@ -860,6 +861,7 @@ body:has(#input_checked:checked) {
 }
 
 .appmobile_background_right>img {
+    width: 100%;
     transform: scale(1.2);
     position: relative;
     top: -25px;
@@ -871,7 +873,7 @@ body:has(#input_checked:checked) {
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 40px;
+    gap: 30px;
     padding: 2rem;
 }
 
@@ -888,11 +890,9 @@ body:has(#input_checked:checked) {
 }
 
 .appmobile_background_left>p {
-    width: 100%;
-    max-width: 90%;
     font-weight: 400;
-    font-size: 17px;
-    height: 77px;
+    font-size: 18px;
+    height: 72px;
     line-height: 24px;
     color: var(--color_323232);
 }
@@ -903,6 +903,7 @@ body:has(#input_checked:checked) {
     justify-content: flex-start;
     align-items: flex-start;
     gap: 30px;
+    margin-top: 50px;
 }
 
 .download_btn>a {
