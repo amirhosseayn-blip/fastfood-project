@@ -861,7 +861,6 @@ body:has(#input_checked:checked) {
 }
 
 .appmobile_background_right>img {
-    width: 100%;
     transform: scale(1.2);
     position: relative;
     top: -25px;
