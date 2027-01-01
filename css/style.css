@@ -1283,7 +1283,7 @@ body:has(#input_checked:checked) {
         padding: 0 1.5rem;
         text-align: justify;
         text-align-last: center;
-        word-spacing: 0px;
+        word-spacing: -1px;
         width: 100%;
         max-width: 90%;
     }
