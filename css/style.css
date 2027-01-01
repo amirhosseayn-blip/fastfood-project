@@ -838,62 +838,61 @@ body:has(#input_checked:checked) {
     padding: 50px 0;
 }
 
-.appmobile_wrraper {
+.wrraper_appmobile {
     width: 100%;
     max-width: 95%;
 }
 
-.appmobile_background {
-    width: 100%;
-    max-width: 95%;
-    background-color: var(--color_E3E3E3);
+.background_appmobile {
     display: grid;
     grid-template-columns: 35% 60%;
-    border-radius: 0 500px 500px 0;
-    gap: 35px;
-    height: 100%;
     justify-content: flex-end;
     align-items: center;
+    background-color: var(--color_F1F1F1);
+    width: 100%;
+    max-width: 95%;
+    border-radius: 0 500px 500px 0;
+    gap: 32px;
 }
 
-.appmobile_background_right {
+.background_appmobile_right {
     width: 100%;
 }
 
-.appmobile_background_right>img {
+.background_appmobile_right>img {
+    height: 100%;
     transform: scale(1.2);
     position: relative;
-    top: -25px;
-    height: 100%;
+    top: -26px;
 }
 
-.appmobile_background_left {
+.background_appmobile_left {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-start;
-    gap: 30px;
+    gap: 20px;
     padding: 2rem;
 }
 
-.appmobile_background_left>h6 {
-    font-weight: 500;
+.background_appmobile_left>h6 {
     font-size: 20px;
+    font-weight: 500;
     color: var(--color_7D7C7C);
 }
 
-.appmobile_background_left>h4 {
-    font-weight: 500;
+.background_appmobile_left>h4 {
     font-size: 48px;
+    font-weight: 500;
     color: var(--color_C90000);
 }
 
-.appmobile_background_left>p {
-    font-weight: 400;
+.background_appmobile_left>p {
     font-size: 18px;
+    font-weight: 400;
+    color: var(--color_323232);
     height: 72px;
     line-height: 24px;
-    color: var(--color_323232);
 }
 
 .download_btn {
@@ -901,22 +900,22 @@ body:has(#input_checked:checked) {
     flex-direction: row;
     justify-content: flex-start;
     align-items: flex-start;
-    gap: 30px;
-    margin-top: 50px;
+    gap: 10px;
+    margin-top: 60px;
 }
 
 .download_btn>a {
+    width: 100%;
+    max-width: 183px;
+    height: 60px;
+    padding: 8px 16px;
+    background-color: var(--color_504F4F);
     display: flex;
     flex-direction: row;
     justify-content: flex-start;
     align-items: center;
     gap: 10px;
-    width: 100%;
-    max-width: 183px;
-    border-radius: 50px;
-    padding: 8px 16px;
-    background-color: #504F4F;
-    height: 60px;
+    border-radius: 60px;
 }
 
 .pragraph {
@@ -929,15 +928,15 @@ body:has(#input_checked:checked) {
 
 .pragraph>span {
     text-wrap: nowrap;
-    font-size: 14px;
-    font-weight: 300;
     color: var(--color-fff);
+    font-weight: 300;
+    font-size: 14px;
 }
 
 .pragraph>p {
+    color: var(--color-fff);
     font-weight: 500;
     font-size: 16px;
-    color: var(--color-fff);
 }
 
 @media screen and (min-width:768px) and (max-width:1032px) {
@@ -1021,38 +1020,42 @@ body:has(#input_checked:checked) {
         font-size: 28px;
     }
 
-    .appmobile_wrraper {
+    .wrraper_appmobile {
+        width: 100%;
         max-width: 99%;
     }
 
-    .appmobile_background {
+    .background_appmobile {
+        width: 100%;
         max-width: 99%;
         padding: 60px 0;
         overflow: hidden;
     }
 
-    .appmobile_background_right {
+    .background_appmobile_right {
         grid-row-start: 2;
+        width: 100%;
     }
 
-    .appmobile_background_right>img {
+    .background_appmobile_right>img {
+        position: relative;
         top: 55px;
         transform: scale(1.1);
     }
 
-    .appmobile_background_left>h4 {
-        font-size: 40px;
-    }
-
-    .appmobile_background_left>p {
-        width: 100%;
-        max-width: 95%;
-    }
-
-    .appmobile_background_left {
+    .background_appmobile_left {
         grid-column: 2 span;
     }
 
+    .background_appmobile_left>h4 {
+        font-size: 40px;
+    }
+
+    .background_appmobile_left>p {
+        width: 100%;
+        max-width: 93%;
+        font-size: 18px;
+    }
 }
 
 @media screen and (max-width:767px) {
@@ -1224,12 +1227,17 @@ body:has(#input_checked:checked) {
         top: 30px;
     }
 
-    .appmobile_wrraper {
+    .appmobile {
         width: 100%;
         max-width: 100%;
     }
 
-    .appmobile_background {
+    .wrraper_appmobile {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .background_appmobile {
         width: 100%;
         max-width: 100%;
         border-radius: 500px 500px 0 0;
@@ -1239,51 +1247,51 @@ body:has(#input_checked:checked) {
         justify-items: center;
         padding-top: 100px;
         overflow: hidden;
+
     }
 
-    .appmobile_background_right>img {
-        transform: none;
+    .background_appmobile_right {
         width: 100%;
-        top: 20px;
-    }
-
-    .appmobile_background_right {
         grid-row-start: 2;
     }
 
-    .download_btn {
+    .background_appmobile_right>img {
         width: 100%;
-        margin-top: 20px;
-        justify-content: space-evenly;
+        transform: none;
+        top: 20px;
     }
 
-    .appmobile_background_left {
-        text-align: center;
-        width: 100%;
+    .background_appmobile_left {
         padding: 0;
     }
 
-    .appmobile_background_left>h6 {
+    .background_appmobile_left>h6 {
+        margin: 0 auto;
+        font-size: 18px;
+    }
+
+    .background_appmobile_left>h4 {
+        font-size: 28px;
+        text-wrap: nowrap;
         margin: 0 auto;
     }
 
-    .appmobile_background_left>h4 {
-        font-size: 26px;
+    .background_appmobile_left>p {
         margin: 0 auto;
-    }
-
-    .appmobile_background_left>p {
-        margin: 0 auto;
+        text-align: center;
+        font-size: 17px;
+        padding: 0 1.5rem;
+        text-align: justify;
+        text-align-last: center;
+        word-spacing: 0px;
+        width: 100%;
+        max-width: 90%;
     }
 
     .download_btn {
         width: 100%;
-        gap: 2px;
-    }
-
-    .download_btn>a {
-        width: 100%;
-        max-width: 180px;
+        align-items: center;
+        justify-content: space-evenly;
     }
 }
 
@@ -1297,6 +1305,23 @@ body:has(#input_checked:checked) {
         transform: scale(1.2);
         right: -30px;
         top: 30px;
+    }
+
+    .background_appmobile_left>h4 {
+        font-size: 25px;
+    }
+
+    .download_btn>a {
+        width: 100%;
+        max-width: 170px;
+    }
+
+    .pragraph>span {
+        font-size: 13px;
+    }
+
+    .pragraph>p {
+        font-size: 14px;
     }
 }
 
@@ -1332,16 +1357,6 @@ body:has(#input_checked:checked) {
         right: -30px;
         top: 30px;
     }
-
-    .download_btn>a {
-        width: 100%;
-        max-width: 170px;
-        margin-top: 20px;
-    }
-
-    .pragraph>span {
-        font-size: 12px;
-    }
 }
 
 @media screen and (max-width:359px) {
@@ -1374,23 +1389,29 @@ body:has(#input_checked:checked) {
         font-size: 16px;
     }
 
-    .download_btn>a {
-        width: 100%;
-        max-width: 155px;
-        margin-top: 20px;
+    .background_appmobile_left>h4 {
+        font-size: 20px;
     }
 
-    .appmobile_background_right {
-        margin: 0 auto;
+    .background_appmobile_left>p {
+        width: 100%;
     }
-    .appmobile_background_right>img{
-        margin: 0 auto;
+
+    .download_btn {
+        gap: 5px;
+        margin-top: 80px;
     }
+
+    .download_btn>a {
+        width: 100%;
+        max-width: 150px;
+    }
+
     .pragraph>span {
-        font-size: 12px;
+        font-size: 11px;
     }
 
     .pragraph>p {
-        font-size: 14px;
+        font-size: 12px;
     }
 }
